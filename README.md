@@ -19,6 +19,24 @@ production limitations.
 [Discuss a scoped pilot](https://github.com/localDev-tech/lead-intake-pilot/issues/new)
 without posting credentials or real customer records.
 
+
+### [Invoice Reconciliation Workflow](https://github.com/localDev-tech/invoice-reconciliation-workflow)
+
+Offline Python and SQLite example for matching simulated payment events to
+invoices, handling duplicates and flagging mismatches. Includes tests and a
+runnable demo. No live payment provider is connected.
+
+### [Follow-up Draft Pilot](https://github.com/localDev-tech/n8n-followup-draft-pilot)
+
+Importable n8n workflow for drafting follow-ups from synthetic missed calls
+and forms. It proposes calendar slots for review and does not send messages
+or book appointments. The planning code has local tests.
+
+### [Island Map Viewer](https://github.com/localDev-tech/island-map-viewer)
+
+An offline map tile exporter and interactive viewer with street, water and
+building layers. Includes original sample assets and alignment checks.
+
 ## Working together
 
 For a custom request, describe the input, desired output and acceptance cases.
