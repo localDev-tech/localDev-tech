@@ -43,4 +43,3 @@ building layers. Includes original sample assets and alignment checks.
 
 For a custom request, describe the input, desired output and acceptance cases.
 Availability, price and delivery scope are agreed before work begins.
-
