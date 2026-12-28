@@ -32,7 +32,7 @@ runnable demo. No live payment provider is connected.
 
 Importable n8n workflow for drafting follow-ups from synthetic missed calls
 and forms. It proposes calendar slots for review and does not send messages
-or book appointments. The planning code has local tests.
+or book appointments. The planning code has local tests. [Try the interactive demo](https://followup-workflow-pilot.vercel.app/) to explore duplicate handling, review and simulated retries.
 
 ### [Island Map Viewer](https://github.com/localDev-tech/island-map-viewer)
 
@@ -43,3 +43,4 @@ building layers. Includes original sample assets and alignment checks.
 
 For a custom request, describe the input, desired output and acceptance cases.
 Availability, price and delivery scope are agreed before work begins.
+
