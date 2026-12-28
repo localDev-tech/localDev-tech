@@ -16,8 +16,10 @@ with example column names and desired output. Please use synthetic data.
 Local Python and n8n example for recording requests, handling duplicates and
 reviewing notification events. The repository documents the tested cases and
 production limitations.
-[Discuss a scoped pilot](https://github.com/localDev-tech/lead-intake-pilot/issues/new)
-without posting credentials or real customer records.
+A proposed $35 USD pilot covers one request format, CSV export, tests and an
+n8n workflow with setup notes. Scope and price are confirmed before work starts.
+[Open a public pilot inquiry](https://github.com/localDev-tech/lead-intake-pilot/issues/new?template=pilot-inquiry.yml).
+Please use fictional examples and never post credentials or customer records.
 
 
 ### [Invoice Reconciliation Workflow](https://github.com/localDev-tech/invoice-reconciliation-workflow)
